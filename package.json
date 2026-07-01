@@ -1,0 +1,21 @@
+{
+  "name": "alignbase-platform",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Open-source platform layer for Alignbase: SDK and plugins.",
+  "license": "MIT",
+  "packageManager": "pnpm@9.15.4",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "clean": "pnpm -r clean",
+    "get-token": "tsx scripts/get-token.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.22.4"
+  }
+}

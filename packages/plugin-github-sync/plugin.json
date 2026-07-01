@@ -1,0 +1,14 @@
+{
+  "spec_version": 1,
+  "name": "github-sync",
+  "version": "0.1.0",
+  "display_name": "GitHub Sync",
+  "description": "Drafts repo README and /docs markdown into Alignbase.",
+  "publisher": "alignbase",
+  "homepage": "https://github.com/Sunpeak-AI/alignbase-platform",
+  "entry": "dist/cli.js",
+  "runtime": "node>=20",
+  "permissions": ["create_context", "edit_context"],
+  "tag_scopes": ["github"],
+  "triggers": ["manual"]
+}

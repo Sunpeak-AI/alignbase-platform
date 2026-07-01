@@ -1,0 +1,35 @@
+{
+  "name": "@alignbase/plugin-github-sync",
+  "version": "0.1.0",
+  "description": "Drafts GitHub repo README and /docs markdown into Alignbase.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "github-sync": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "plugin.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "clean": "rm -rf dist *.tsbuildinfo"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@alignbase/sdk": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^26.0.1",
+    "typescript": "^5.6.3",
+    "vitest": "^4.1.9"
+  }
+}
